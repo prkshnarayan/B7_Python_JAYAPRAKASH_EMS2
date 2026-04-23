@@ -1,0 +1,170 @@
+body {
+    background: #f8f9fc;
+    font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.auth-container {
+    background: linear-gradient(135deg, #f8f9fc 0%, #e9f1ff 100%);
+}
+
+.card {
+    border-radius: 1.5rem;
+}
+
+.card-header.bg-white {
+    background: linear-gradient(180deg, #ffffff 0%, #f8fbff 100%) !important;
+}
+
+.navbar-brand {
+    font-size: 2rem;
+}
+
+.dashboard-card {
+    border: none;
+    border-radius: 1.75rem;
+}
+
+.dashboard-card .card-body {
+    padding: 2rem 1.8rem;
+}
+
+.border-start-primary {
+    border-left: 6px solid #1f6feb !important;
+}
+
+.border-start-success {
+    border-left: 6px solid #198754 !important;
+}
+
+.border-start-warning {
+    border-left: 6px solid #ffbf00 !important;
+}
+
+.border-start-info {
+    border-left: 6px solid #21c1e7 !important;
+}
+
+.text-xs {
+    font-size: 0.82rem;
+    letter-spacing: 0.04em;
+}
+
+#departmentBreakdown .department-row {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+    padding: 1rem 0;
+    border-bottom: 1px solid #e8ecf3;
+}
+
+#departmentBreakdown .department-row:last-child {
+    border-bottom: none;
+}
+
+.dept-chip {
+    min-width: 110px;
+    display: inline-flex;
+    justify-content: center;
+    border-radius: 999px;
+    padding: 0.45rem 0.85rem;
+    font-weight: 600;
+}
+
+.dept-track {
+    flex: 1;
+    height: 8px;
+    background: #e4e9f2;
+    border-radius: 999px;
+    overflow: hidden;
+}
+
+.dept-fill {
+    height: 100%;
+    background: linear-gradient(90deg, #6482ea, #8b5fbf);
+    border-radius: inherit;
+}
+
+.dept-count {
+    width: 28px;
+    text-align: right;
+    font-size: 1.1rem;
+    color: #495057;
+}
+
+#recentEmployees .list-group-item {
+    border: none;
+    border-bottom: 1px solid #e8ecf3;
+    padding: 1.3rem 1.5rem;
+}
+
+#recentEmployees .list-group-item:last-child {
+    border-bottom: none;
+}
+
+.recent-avatar {
+    width: 54px;
+    height: 54px;
+    border-radius: 50%;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    background: linear-gradient(135deg, #5c6ad9, #7d5cc9);
+    color: #ffffff;
+    font-weight: 700;
+    font-size: 1.45rem;
+}
+
+.status-badge {
+    border-radius: 999px;
+    padding: 0.3rem 0.8rem;
+    font-weight: 600;
+    display: inline-block;
+}
+
+.status-active {
+    background: #d8efe6;
+    color: #1f6a49;
+}
+
+.status-inactive {
+    background: #f5d7dd;
+    color: #a53549;
+}
+
+.dept-badge {
+    border-radius: 999px;
+    padding: 0.3rem 0.8rem;
+    font-weight: 600;
+    display: inline-block;
+}
+
+.employee-action-group {
+    display: flex;
+    gap: 0.4rem;
+    flex-wrap: wrap;
+}
+
+.table td,
+.table th {
+    vertical-align: middle;
+}
+
+.toggle-password {
+    border-left: 0;
+}
+
+#paginationBar .btn.active {
+    background-color: #0d6efd;
+    border-color: #0d6efd;
+    color: #ffffff;
+}
+
+.toast {
+    min-width: 320px;
+}
+
+@media (max-width: 991px) {
+    .navbar .d-flex {
+        margin-top: 1rem;
+    }
+}

@@ -1,0 +1,86 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "P:\\upGrad\\MINI_PROJ\\EMS2_MINIPROJ\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{9C58DA22-3696-F8C4-355F-17D433D92959}|EMS.API\\EMS.API.csproj|p:\\upgrad\\mini_proj\\ems2_miniproj\\ems.api\\ems.api.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{9C58DA22-3696-F8C4-355F-17D433D92959}|EMS.API\\EMS.API.csproj|solutionrelative:ems.api\\ems.api.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9C58DA22-3696-F8C4-355F-17D433D92959}|EMS.API\\EMS.API.csproj|p:\\upgrad\\mini_proj\\ems2_miniproj\\ems.api\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{9C58DA22-3696-F8C4-355F-17D433D92959}|EMS.API\\EMS.API.csproj|solutionrelative:ems.api\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9C58DA22-3696-F8C4-355F-17D433D92959}|EMS.API\\EMS.API.csproj|p:\\upgrad\\mini_proj\\ems2_miniproj\\ems.api\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{9C58DA22-3696-F8C4-355F-17D433D92959}|EMS.API\\EMS.API.csproj|solutionrelative:ems.api\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9C58DA22-3696-F8C4-355F-17D433D92959}|EMS.API\\EMS.API.csproj|p:\\upgrad\\mini_proj\\ems2_miniproj\\ems.api\\data\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9C58DA22-3696-F8C4-355F-17D433D92959}|EMS.API\\EMS.API.csproj|solutionrelative:ems.api\\data\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "EMS.API.csproj",
+              "DocumentMoniker": "P:\\upGrad\\MINI_PROJ\\EMS2_MINIPROJ\\EMS.API\\EMS.API.csproj",
+              "RelativeDocumentMoniker": "EMS.API\\EMS.API.csproj",
+              "ToolTip": "P:\\upGrad\\MINI_PROJ\\EMS2_MINIPROJ\\EMS.API\\EMS.API.csproj",
+              "RelativeToolTip": "EMS.API\\EMS.API.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-04-14T05:37:31.365Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "launchSettings.json",
+              "DocumentMoniker": "P:\\upGrad\\MINI_PROJ\\EMS2_MINIPROJ\\EMS.API\\Properties\\launchSettings.json",
+              "RelativeDocumentMoniker": "EMS.API\\Properties\\launchSettings.json",
+              "ToolTip": "P:\\upGrad\\MINI_PROJ\\EMS2_MINIPROJ\\EMS.API\\Properties\\launchSettings.json",
+              "RelativeToolTip": "EMS.API\\Properties\\launchSettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-04-14T05:36:53.596Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "P:\\upGrad\\MINI_PROJ\\EMS2_MINIPROJ\\EMS.API\\appsettings.json",
+              "RelativeDocumentMoniker": "EMS.API\\appsettings.json",
+              "ToolTip": "P:\\upGrad\\MINI_PROJ\\EMS2_MINIPROJ\\EMS.API\\appsettings.json",
+              "RelativeToolTip": "EMS.API\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-04-14T05:31:11.186Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "AppDbContext.cs",
+              "DocumentMoniker": "P:\\upGrad\\MINI_PROJ\\EMS2_MINIPROJ\\EMS.API\\Data\\AppDbContext.cs",
+              "RelativeDocumentMoniker": "EMS.API\\Data\\AppDbContext.cs",
+              "ToolTip": "P:\\upGrad\\MINI_PROJ\\EMS2_MINIPROJ\\EMS.API\\Data\\AppDbContext.cs",
+              "RelativeToolTip": "EMS.API\\Data\\AppDbContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-14T05:30:54.569Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
